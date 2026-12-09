@@ -1,0 +1,22 @@
+[90m= [39m[34;4mIlluminate\Support\Collection[39;24m {#8155
+    [34mall[39m: [
+      {#8156
+        +"[1mid[22m": [35m1[39m,
+        +"[1mprogram_studi[22m": [32m"[39m[32mTeknik Informatika[39m[32m"[39m,
+        +"[1mcreated_at[22m": [32m"[39m[32m2026-09-27 20:07:05[39m[32m"[39m,
+        +"[1mupdated_at[22m": [32m"[39m[32m2026-09-27 20:07:05[39m[32m"[39m,
+      },
+      {#8158
+        +"[1mid[22m": [35m2[39m,
+        +"[1mprogram_studi[22m": [32m"[39m[32mTeknologi Rekayasa Komputer Jaringan[39m[32m"[39m,
+        +"[1mcreated_at[22m": [32m"[39m[32m2026-09-27 20:07:05[39m[32m"[39m,
+        +"[1mupdated_at[22m": [32m"[39m[32m2026-09-27 20:07:05[39m[32m"[39m,
+      },
+      {#8160
+        +"[1mid[22m": [35m3[39m,
+        +"[1mprogram_studi[22m": [32m"[39m[32mSistem Informasi[39m[32m"[39m,
+        +"[1mcreated_at[22m": [32m"[39m[32m2026-09-27 20:07:06[39m[32m"[39m,
+        +"[1mupdated_at[22m": [32m"[39m[32m2026-09-27 20:07:06[39m[32m"[39m,
+      },
+    ],
+  }
